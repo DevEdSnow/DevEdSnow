@@ -17,6 +17,7 @@ Here are some ideas to get you started:
 
 
 
+
 <!-- Banner estilo hacker -->
 <img src="https://img.shields.io/badge/Hacker-No%20Ético-red?style=for-the-badge&logo=probot&logoColor=white" />
 
