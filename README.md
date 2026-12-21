@@ -1,6 +1,5 @@
 <!--
-
-## Hi there 👋
+## Hi here 👋
 ghghghgh
 <!--
 **DevEdSnow/DevEdSnow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
